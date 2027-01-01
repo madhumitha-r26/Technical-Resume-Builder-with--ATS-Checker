@@ -1,4 +1,4 @@
-# Technical Resume Builder & ATS Checker Application
+# Technical Resume Builder with ATS Checker Application
 
 A multi-page Streamlit application for building technical resumes and checking how well a resume matches a job description.
 
