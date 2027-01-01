@@ -20,11 +20,6 @@ if 'nlp_model' not in st.session_state:
 
 st.set_page_config(page_title="Tech Resume Score Checker", page_icon="logo.png", layout=None, initial_sidebar_state=None, menu_items=None)
 
-with st.container(horizontal=True):
-    st.space("stretch")
-    st.image("logo.png", width=100)
-    st.space("stretch")
-
 st.title("Technical Resume Score Checker", text_alignment="center")
 st.text("Upload you resume and paste the JD of the job to analyze your resume against any job description and receive an intelligent ATS match score with actionable insights.", text_alignment="center")
 
